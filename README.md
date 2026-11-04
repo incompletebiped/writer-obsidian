@@ -85,6 +85,20 @@ Backups from Writer 3.x and 4.x both work.
 - Full-screen mode and the daily writing screen
 - Ads, analytics and in-app purchases, which were removed on purpose
 
+## How it's built
+
+| | Original Writer | This version |
+|---|---|---|
+| Language | Java | Kotlin |
+| Screens | XML layouts | Jetpack Compose |
+| Editor | [Knife](https://github.com/mthli/Knife) rich-text editor | A custom editor that works like Knife |
+| Notes stored as | HTML in an SQLite database inside the app | Markdown files in your vault folder |
+| Settings | SQLite tables | AndroidX DataStore |
+| Extras | Ads, Firebase analytics, in-app purchases, Google Drive backup | None |
+
+The original's language is inferred from its compiled code, since its source was never
+published. It bundles some Kotlin libraries, but its own classes show Java's markers.
+
 ## Building
 
 Requires JDK 17 or newer and the Android SDK (API 36).
