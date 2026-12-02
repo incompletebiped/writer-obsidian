@@ -1,5 +1,7 @@
 # Writer (Obsidian edition)
 
+![Writer, Obsidian edition: the minimalist Android writing app, saving notes as Markdown in an Obsidian vault](docs/media/cover.png)
+
 Essentially a fork of **Writer** by xeasec (`app.Xeasec.writer`), a minimal Android
 writing app that was abandoned by its author and is no longer available. This version
 keeps the way Writer looks and works, with the same screens, editor, themes, fonts and
